@@ -6,4 +6,4 @@ Before proposing substantial implementation work, open an issue describing the o
 
 Separate observed behavior from inference. Include hardware model and firmware version, but redact serial numbers and account identifiers. Explain whether a result was reproduced and which external services were required.
 
-Licensing is not yet selected. Please discuss proposed code contributions before submitting them; do not assume project-wide contribution or reuse terms have been established.
+This project is under the MIT License in LICENSE. By submitting a contribution, you agree that it may be included under that license. Do not submit material you cannot license that way.

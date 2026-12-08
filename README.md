@@ -32,8 +32,8 @@ Explicit wearer control; minimal data collection; honest capability claims; evid
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
 
-## Licensing and openness
-Our intention is open-source development with public documentation and reproducible experiments. A license has not yet been selected; this initial publication does not grant an open-source license. Do not assume permission to reuse material merely because this repository is public. Third-party components retain their own terms. No model weights are currently developed or distributed here.
+## License
+This project is licensed under the [MIT License](LICENSE). Copyright is recorded as RAWvM. Third-party components retain their own terms. No model weights are currently developed or distributed here. A public repository is not permission to copy vendor firmware or other material this project does not own.
 
 ## Independence
 An independent research project, not affiliated with or endorsed by Meta, Ray-Ban, Snap, or the authors of referenced projects.
