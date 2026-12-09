@@ -8,7 +8,7 @@ Your glasses. Your questions. Your choice of intelligence.
 Q-Vision is an early-stage research project exploring user-controlled smart-glasses interfaces for personal AI. We are starting with personally owned, displayless Ray-Ban smart glasses and asking how much control their owner can reclaim.
 
 ## Current status
-Research and hardware identification. The exact model and firmware have not yet been recorded. No working jailbreak, replacement firmware, Linux installation, vendor-independent operation, or tested hardware support is claimed. This repository does not yet contain a working application.
+Research. The starting pair is a displayless Ray-Ban Meta Wayfarer, model RW4008. Firmware is not yet recorded. No working jailbreak, replacement firmware, Linux installation, vendor-independent operation, or tested hardware support is claimed. This repository does not yet contain a working application.
 
 ## Initial objectives
 - Identify the starting hardware and firmware.

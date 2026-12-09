@@ -18,3 +18,11 @@ Future entries should include date, objective, artifacts and versions, procedure
 ## 2026-12-08 — license selected
 
 The project license is the MIT License. The copyright line uses RAWvM, the public account, not a personal name or email. No glasses were connected for this entry. Model, firmware, and phone platform remain pending. No CODEOWNERS file was added: with one maintainer and no branch protection, that file would not enforce review.
+
+## 2026-12-08 — hardware identified
+
+The owner photographed the printed temple text. The published identification is Ray-Ban Meta Wayfarer, model RW4008, color 601ST3, size 53-22, temple 155, lens mark 3P, no display. The printed FCC ID is 2AYOA-4003. The serial number and the photographs were not committed.
+
+A separate Windows USB scan, with the included cable plugged in, listed only laptop devices and one unrelated drive bridge. A green light came on. The cable charged the glasses and did not expose them as a data device.
+
+Public listings describe RW4008 601ST3 53-22 as a large Gen 1 Wayfarer. That generation label is from those listings, not from firmware. Firmware, phone platform, and companion-app version remain pending. No device modification was performed.
