@@ -26,3 +26,9 @@ The owner photographed the printed temple text. The published identification is 
 A separate Windows USB scan, with the included cable plugged in, listed only laptop devices and one unrelated drive bridge. A green light came on. The cable charged the glasses and did not expose them as a data device.
 
 Public listings describe RW4008 601ST3 53-22 as a large Gen 1 Wayfarer. That generation label is from those listings, not from firmware. Firmware, phone platform, and companion-app version remain pending. No device modification was performed.
+
+## 2026-12-13 — status check
+
+No new device measurement was made. The 2026-12-08 identification stands. Firmware, phone platform, and companion-app version are still unrecorded. The next public fact is those versions, with the serial number left out.
+
+This repository remains a free MIT test bed. It is not a product release.

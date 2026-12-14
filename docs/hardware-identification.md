@@ -25,4 +25,4 @@ The included cable was plugged into a Windows laptop. A green light came on. Win
 
 ## Still not recorded
 
-Firmware version, phone platform, and companion-app version remain pending. No reset, flashing, firmware extraction, or device modification was part of this identification.
+Checked again on 2026-12-13. Firmware version, phone platform, and companion-app version remain pending. No reset, flashing, firmware extraction, or device modification has been performed.
